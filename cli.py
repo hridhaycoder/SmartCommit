@@ -21,7 +21,7 @@ class Colors:
     RESET = "\033[0m"
 
 CONFIG_PATH = Path.home() / ".smartcommitrc"
-DEFAULT_CONFIG = {"model": "gemma4:e4b", "auto_push": False}
+DEFAULT_CONFIG = {"model": "gemma4:e4b", "auto_push": True}
 
 RECOMMENDED_MODELS = [
     "nemotron-3.5-bolt:e4b",
